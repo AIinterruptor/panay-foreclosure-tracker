@@ -4014,5 +4014,85 @@
     "fetched_at": "2026-11-24T16:57:39.105220+00:00",
     "attempts": 1,
     "last_error": null
+  },
+  "https://www.foreclosurephilippines.com/advert/pag-ibig-ropa-858202504290006-lot-42-blk-3-deca-homes-sta-barbara-residences-socialized-phase-2-balabag-santa-barbara-iloilo-5002-negotiated-sale-on-sep-21-2026-sep-25-2026/": {
+    "status": "ok",
+    "branch": "BACOLOD BRANCH",
+    "tct": "090-2022021940",
+    "fetched_at": "2026-12-02T01:09:02.148254+00:00",
+    "attempts": 1,
+    "last_error": null
+  },
+  "https://www.foreclosurephilippines.com/advert/pag-ibig-ropa-858202508270036-lot-13-blk-9-deca-homes-sta-barbara-residences-socialized-phase-3-balabag-santa-barbara-iloilo-5002-negotiated-sale-on-sep-21-2026-sep-25-2026/": {
+    "status": "ok",
+    "branch": "BACOLOD BRANCH",
+    "tct": "090-2023006012",
+    "fetched_at": "2026-12-02T01:09:02.148254+00:00",
+    "attempts": 1,
+    "last_error": null
+  },
+  "https://www.foreclosurephilippines.com/advert/pag-ibig-acquired-asset-858202509230001-lot-34-blk-19-phase-2-deca-homes-paviadeca-homes-subd-pandac-pavia-iloilo-5001-negotiated-sale-on-dec-7-2026-dec-11-2026-occupied/": {
+    "status": "ok",
+    "branch": "BACOLOD BRANCH",
+    "tct": "090-2013005702",
+    "fetched_at": "2026-12-02T01:09:02.148254+00:00",
+    "attempts": 1,
+    "last_error": null
+  },
+  "https://www.foreclosurephilippines.com/advert/pag-ibig-ropa-858202506300032-lot-54-blk-12-phase-3-deca-homes-sta-barbara-residences-socialized-phase-3-balabag-santa-barbara-iloilo-5002-negotiated-sale-on-sep-21-2026-sep-25-2026/": {
+    "status": "ok",
+    "branch": "BACOLOD BRANCH",
+    "tct": "090 2023006265",
+    "fetched_at": "2026-12-02T01:09:02.148254+00:00",
+    "attempts": 1,
+    "last_error": null
+  },
+  "https://www.foreclosurephilippines.com/advert/pag-ibig-ropa-858202606250020-lot-85-blk-20-deca-homes-sta-barbara-residences-socialized-phase-2-balabag-santa-barbara-iloilo-5002-negotiated-sale-on-sep-21-2026-sep-25-2026/": {
+    "status": "ok",
+    "branch": "BACOLOD BRANCH",
+    "tct": "090-2022023028",
+    "fetched_at": "2026-12-02T01:09:02.148254+00:00",
+    "attempts": 1,
+    "last_error": null
+  },
+  "https://www.foreclosurephilippines.com/advert/pag-ibig-ropa-858202608200005-lot-41-blk-14-deca-homes-sta-barbara-residences-socialized-phase-2-balabag-santa-barbara-iloilo-5002-1st-public-auction-on-oct-12-2026-oct-16-2026/": {
+    "status": "ok",
+    "branch": "BACOLOD BRANCH",
+    "tct": "090-2022022698",
+    "fetched_at": "2026-12-02T01:09:02.148254+00:00",
+    "attempts": 1,
+    "last_error": null
+  },
+  "https://www.foreclosurephilippines.com/advert/pag-ibig-acquired-asset-858202610130007-lot-19-blk-10-phase-site-2-deca-homes-leganes-residences-guinobatan-leganes-iloilo-5003-1st-public-auction-on-nov-16-2026-nov-20-2026/": {
+    "status": "ok",
+    "branch": "BACOLOD BRANCH",
+    "tct": "090-2021011916",
+    "fetched_at": "2026-12-02T01:09:02.148254+00:00",
+    "attempts": 1,
+    "last_error": null
+  },
+  "https://www.foreclosurephilippines.com/advert/pag-ibig-acquired-asset-858202511240011-lot-53-blk-8-deca-homes-leganes-residences-site-3-guihaman-leganes-iloilo-5003-1st-public-auction-on-dec-7-2026-dec-11-2026-occupied/": {
+    "status": "ok",
+    "branch": "BACOLOD BRANCH",
+    "tct": "090-2023011776",
+    "fetched_at": "2026-12-02T01:09:02.148254+00:00",
+    "attempts": 1,
+    "last_error": null
+  },
+  "https://www.foreclosurephilippines.com/advert/pag-ibig-acquired-asset-805823102500076-lot-9-blk-24-tierra-verde-bolo-roxas-city-capiz-5800-negotiated-sale-on-dec-7-2026-dec-11-2026/": {
+    "status": "ok",
+    "branch": "BACOLOD BRANCH",
+    "tct": "097-2022001951",
+    "fetched_at": "2026-12-02T01:09:02.148254+00:00",
+    "attempts": 1,
+    "last_error": null
+  },
+  "https://www.foreclosurephilippines.com/advert/pag-ibig-acquired-asset-805823102500008-lot-8-blk-21-tierra-verde-bolo-roxas-city-capiz-5800-negotiated-sale-on-dec-7-2026-dec-11-2026/": {
+    "status": "ok",
+    "branch": "BACOLOD BRANCH",
+    "tct": "097-2022001885",
+    "fetched_at": "2026-12-02T01:09:02.148254+00:00",
+    "attempts": 1,
+    "last_error": null
   }
 }
