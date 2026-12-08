@@ -4094,5 +4094,61 @@
     "fetched_at": "2026-12-02T01:09:02.148254+00:00",
     "attempts": 1,
     "last_error": null
+  },
+  "https://www.foreclosurephilippines.com/advert/pag-ibig-acquired-asset-858202511270004-lot-39-blk-08-phase-ii-deca-homes-subdivision-pandac-pavia-iloilo-5001-1st-public-auction-on-dec-14-2026-dec-18-2026-occupied/": {
+    "status": "ok",
+    "branch": "BACOLOD BRANCH",
+    "tct": "090-2019008241",
+    "fetched_at": "2026-12-08T17:38:36.155976+00:00",
+    "attempts": 1,
+    "last_error": null
+  },
+  "https://www.foreclosurephilippines.com/advert/pag-ibig-acquired-asset-858202508190015-lot-56-blk-5-deca-homes-sta-barbara-residences-socialized-phase-2-balabag-santa-barbara-iloilo-5002-negotiated-sale-on-dec-14-2026-dec-18-2026/": {
+    "status": "ok",
+    "branch": "BACOLOD BRANCH",
+    "tct": "090-2022022105",
+    "fetched_at": "2026-12-08T17:38:36.155976+00:00",
+    "attempts": 1,
+    "last_error": null
+  },
+  "https://www.foreclosurephilippines.com/advert/pag-ibig-acquired-asset-858202606250023-lot-10-blk-1-deca-homes-sta-barbara-resort-residences-phase-2-site-7-balabag-santa-barbara-iloilo-5002-negotiated-sale-on-dec-14-2026-dec-18-2026/": {
+    "status": "ok",
+    "branch": "BACOLOD BRANCH",
+    "tct": "090-2023014775",
+    "fetched_at": "2026-12-08T17:38:36.155976+00:00",
+    "attempts": 1,
+    "last_error": null
+  },
+  "https://www.foreclosurephilippines.com/advert/pag-ibig-acquired-asset-858202508290001-lot-10-blk-20-phase-2-deca-homes-sta-barbara-residences-socialized-phase-2-balabag-santa-barbara-iloilo-5002-negotiated-sale-on-dec-14-2026-dec-18/": {
+    "status": "ok",
+    "branch": "BACOLOD BRANCH",
+    "tct": "902022022953",
+    "fetched_at": "2026-12-08T17:38:36.155976+00:00",
+    "attempts": 1,
+    "last_error": null
+  },
+  "https://www.foreclosurephilippines.com/advert/pag-ibig-acquired-asset-858202509250005-lot-17-blk-14-phase-s2-deca-homes-leganes-residences-guinobatan-leganes-iloilo-5003-negotiated-sale-on-dec-14-2026-dec-18-2026/": {
+    "status": "ok",
+    "branch": "BACOLOD BRANCH",
+    "tct": "090-2021012013",
+    "fetched_at": "2026-12-08T17:38:36.155976+00:00",
+    "attempts": 1,
+    "last_error": null
+  },
+  "https://www.foreclosurephilippines.com/advert/pag-ibig-acquired-asset-858202605220003-lot-14-blk-56-deca-homes-pavia-resort-residences-jibao-an-pavia-iloilo-5001-1st-public-auction-on-dec-14-2026-dec-18-2026-occupied/": {
+    "status": "ok",
+    "branch": "BACOLOD BRANCH",
+    "tct": "090-2016010004",
+    "fetched_at": "2026-12-08T17:38:36.155976+00:00",
+    "attempts": 1,
+    "last_error": null
+  },
+  "https://www.foreclosurephilippines.com/advert/pag-ibig-acquired-asset-858202212230009-lot-2478-b-3-b-4-a-blk-psd-06-038731-lanot-roxas-city-capiz-5800-negotiated-sale-on-dec-14-2026-dec-18-2026/": {
+    "status": "ok",
+    "branch": "BACOLOD BRANCH",
+    "tct": "097-2024001259",
+    "fetched_at": "2026-12-08T17:38:36.155976+00:00",
+    "attempts": 1,
+    "last_error": null
   }
 }
