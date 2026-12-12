@@ -1,10 +1,10 @@
 {
-  "last_run_utc": "2026-12-11T08:52:50.379669+00:00",
-  "last_run_manila": "2026-12-11 16:52 UTC+08:00",
-  "total": 172,
+  "last_run_utc": "2026-12-12T05:05:41.810034+00:00",
+  "last_run_manila": "2026-12-12 13:05 UTC+08:00",
+  "total": 135,
   "per_source": {
     "foreclosurephilippines": {
-      "count": 126,
+      "count": 66,
       "ok": true,
       "error": null,
       "stale": false
@@ -34,5 +34,5 @@
       "stale": true
     }
   },
-  "near_miss_dupes": 12
+  "near_miss_dupes": 8
 }
