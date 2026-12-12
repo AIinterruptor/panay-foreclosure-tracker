@@ -4150,5 +4150,13 @@
     "fetched_at": "2026-12-08T17:38:36.155976+00:00",
     "attempts": 1,
     "last_error": null
+  },
+  "https://www.foreclosurephilippines.com/advert/bdo-foreclosed-farm-lot-vacant-lot-unnamed-old-provincial-road-brgys-carbasana-maribong-alogmawa-calinog-lambunao-iloilo-for-sale/": {
+    "status": "no_branch",
+    "branch": null,
+    "tct": null,
+    "fetched_at": "2026-12-12T21:32:57.065456+00:00",
+    "attempts": 1,
+    "last_error": null
   }
 }
