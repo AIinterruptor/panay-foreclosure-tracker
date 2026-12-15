@@ -4158,5 +4158,77 @@
     "fetched_at": "2026-12-12T21:32:57.065456+00:00",
     "attempts": 1,
     "last_error": null
+  },
+  "https://www.foreclosurephilippines.com/advert/pag-ibig-acquired-asset-858202410170010-lot-17-blk-27-deca-homes-sta-barbara-residences-socialized-phase-2-balabag-santa-barbara-iloilo-5002-negotiated-sale-on-nov-21-2026-nov-27-2026/": {
+    "status": "ok",
+    "branch": "BACOLOD BRANCH",
+    "tct": "090-2022023602",
+    "fetched_at": "2026-12-15T00:27:07.454714+00:00",
+    "attempts": 1,
+    "last_error": null
+  },
+  "https://www.foreclosurephilippines.com/advert/pag-ibig-acquired-asset-858202609110003-lot-57-blk-6-deca-homes-sta-barbara-residences-socialized-phase-2-balabag-santa-barbara-iloilo-5002-2nd-public-auction-on-nov-23-2026-nov-27-2026/": {
+    "status": "ok",
+    "branch": "BACOLOD BRANCH",
+    "tct": "090-2022022182",
+    "fetched_at": "2026-12-15T00:27:07.454714+00:00",
+    "attempts": 1,
+    "last_error": null
+  },
+  "https://www.foreclosurephilippines.com/advert/pag-ibig-acquired-asset-858202511280024-lot-49-blk-19-deca-homes-sta-barbara-residences-socialized-phase-2-balabag-santa-barbara-iloilo-5002-1st-public-auction-on-jan-4-2027-jan-8-2027/": {
+    "status": "ok",
+    "branch": "BACOLOD BRANCH",
+    "tct": "090-2022022904",
+    "fetched_at": "2026-12-15T00:27:07.454714+00:00",
+    "attempts": 1,
+    "last_error": null
+  },
+  "https://www.foreclosurephilippines.com/advert/pag-ibig-acquired-asset-858202609170011-lot-44-blk-14-deca-homes-sta-barbara-residences-socialized-phase-2-balabag-santa-barbara-iloilo-5002-1st-public-auction-on-jan-4-2027-jan-8-2027/": {
+    "status": "ok",
+    "branch": "BACOLOD BRANCH",
+    "tct": "090-2022022701",
+    "fetched_at": "2026-12-15T00:27:07.454714+00:00",
+    "attempts": 1,
+    "last_error": null
+  },
+  "https://www.foreclosurephilippines.com/advert/pag-ibig-acquired-asset-858202606250021-lot-24-blk-33-deca-homes-sta-barbara-residences-socialized-phase-3-balabag-santa-barbara-iloilo-5002-2nd-public-auction-on-nov-23-2026-nov-27-202/": {
+    "status": "ok",
+    "branch": "BACOLOD BRANCH",
+    "tct": "090-2023007354",
+    "fetched_at": "2026-12-15T00:27:07.454714+00:00",
+    "attempts": 1,
+    "last_error": null
+  },
+  "https://www.foreclosurephilippines.com/advert/pag-ibig-acquired-asset-858202407310010-lot-17-blk-16-phase-s2-deca-homes-leganes-residences-guinobatan-leganes-iloilo-5003-negotiated-sale-on-dec-21-2026-dec-29-2026/": {
+    "status": "ok",
+    "branch": "BACOLOD BRANCH",
+    "tct": "090-2021012067",
+    "fetched_at": "2026-12-15T00:27:07.454714+00:00",
+    "attempts": 1,
+    "last_error": null
+  },
+  "https://www.foreclosurephilippines.com/advert/pag-ibig-acquired-asset-858202609170009-lot-6-blk-21-deca-homes-leganes-residences-site-5-guinobatan-leganes-iloilo-5003-2nd-public-auction-on-nov-23-2026-nov-27-2026/": {
+    "status": "ok",
+    "branch": "BACOLOD BRANCH",
+    "tct": "090-2024011634",
+    "fetched_at": "2026-12-15T00:27:07.454714+00:00",
+    "attempts": 1,
+    "last_error": null
+  },
+  "https://www.foreclosurephilippines.com/advert/pag-ibig-acquired-asset-805823102500100-lot-10-blk-25-tierra-verde-bolo-roxas-city-capiz-5800-negotiated-sale-on-nov-21-2026-nov-27-2026/": {
+    "status": "ok",
+    "branch": "BACOLOD BRANCH",
+    "tct": "097-2022001975",
+    "fetched_at": "2026-12-15T00:27:07.454714+00:00",
+    "attempts": 1,
+    "last_error": null
+  },
+  "https://www.foreclosurephilippines.com/advert/pag-ibig-acquired-asset-805823102500062-lot-15-blk-23-tierra-verde-bolo-roxas-city-capiz-5800-negotiated-sale-on-nov-21-2026-nov-27-2026/": {
+    "status": "ok",
+    "branch": "BACOLOD BRANCH",
+    "tct": "097-2022001938",
+    "fetched_at": "2026-12-15T00:27:07.454714+00:00",
+    "attempts": 1,
+    "last_error": null
   }
 }
