@@ -4230,5 +4230,45 @@
     "fetched_at": "2026-12-15T00:27:07.454714+00:00",
     "attempts": 1,
     "last_error": null
+  },
+  "https://www.foreclosurephilippines.com/advert/pag-ibig-acquired-asset-858202407220008-lot-5-blk-8-dumangas-country-village-tabucan-dumangas-iloilo-5006-2nd-public-auction-on-jan-4-2027-jan-8-2027/": {
+    "status": "ok",
+    "branch": "BACOLOD BRANCH",
+    "tct": "090-2013001621",
+    "fetched_at": "2026-12-16T01:54:44.706074+00:00",
+    "attempts": 1,
+    "last_error": null
+  },
+  "https://www.foreclosurephilippines.com/advert/pag-ibig-acquired-asset-858202407220004-lot-6-blk-8-dumangas-country-village-tabucan-dumangas-iloilo-5006-2nd-public-auction-on-jan-4-2027-jan-8-2027/": {
+    "status": "ok",
+    "branch": "BACOLOD BRANCH",
+    "tct": "090-2013001622",
+    "fetched_at": "2026-12-16T01:54:44.706074+00:00",
+    "attempts": 1,
+    "last_error": null
+  },
+  "https://www.foreclosurephilippines.com/advert/pag-ibig-acquired-asset-858202407220006-lot-7-blk-8-dumangas-country-village-tabucan-dumangas-iloilo-5006-2nd-public-auction-on-jan-4-2027-jan-8-2027/": {
+    "status": "ok",
+    "branch": "BACOLOD BRANCH",
+    "tct": "090-2013001623",
+    "fetched_at": "2026-12-16T01:54:44.706074+00:00",
+    "attempts": 1,
+    "last_error": null
+  },
+  "https://www.foreclosurephilippines.com/advert/pag-ibig-acquired-asset-858202407220007-lot-8-blk-8-dumangas-country-village-tabucan-dumangas-iloilo-5006-2nd-public-auction-on-jan-4-2027-jan-8-2027/": {
+    "status": "ok",
+    "branch": "BACOLOD BRANCH",
+    "tct": "090-2013001624",
+    "fetched_at": "2026-12-16T01:54:44.706074+00:00",
+    "attempts": 1,
+    "last_error": null
+  },
+  "https://www.foreclosurephilippines.com/advert/pag-ibig-acquired-asset-858202411270002-lot-1-blk-56-deca-homes-pavia-resort-residences-jibao-an-pavia-iloilo-5001-2nd-public-auction-on-jan-4-2027-jan-8-2027-occupied/": {
+    "status": "ok",
+    "branch": "BACOLOD BRANCH",
+    "tct": "090-2016009991",
+    "fetched_at": "2026-12-16T01:54:44.706074+00:00",
+    "attempts": 1,
+    "last_error": null
   }
 }
