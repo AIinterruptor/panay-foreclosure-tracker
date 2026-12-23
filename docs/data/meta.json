@@ -1,13 +1,13 @@
 {
-  "last_run_utc": "2026-12-23T13:07:33.275546+00:00",
-  "last_run_manila": "2026-12-23 21:07 UTC+08:00",
+  "last_run_utc": "2026-12-23T22:34:37.127052+00:00",
+  "last_run_manila": "2026-12-24 06:34 UTC+08:00",
   "total": 155,
   "per_source": {
     "foreclosurephilippines": {
-      "count": 0,
-      "ok": false,
-      "error": "timeout after 180s",
-      "stale": true
+      "count": 126,
+      "ok": true,
+      "error": null,
+      "stale": false
     },
     "pagibig_opa": {
       "count": 0,
